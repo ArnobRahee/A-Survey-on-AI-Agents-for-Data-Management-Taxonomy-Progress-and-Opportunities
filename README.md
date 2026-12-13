@@ -4,8 +4,6 @@
 
 This repository maintains the paper list for our survey: **"A Survey on AI Agents for Data Management: Taxonomy, Progress, and Opportunities"**
 
-> **Authors:** Arnob Rahee and Arijit Khan, Bowling Green State University
-
 The survey covers **52 primary publications** (first public version between 1 January 2023 and 18 August 2026) across **eleven data management task families**. GenDB is counted under both SQL Query Optimization and Database Engine Design, giving **53 task placements**. Each system is labeled on the four orthogonal taxonomy dimensions and two secondary descriptors defined in Section 3 of the paper.
 
 ## Content
